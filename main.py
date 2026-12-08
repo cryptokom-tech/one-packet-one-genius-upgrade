@@ -33,6 +33,8 @@ def main() -> None:
     assert 1 <= len(text) <= 180
     assert text.strip() == text and text.strip()
     assert text.count(".") == 1 and text.endswith(".")
+    # One sentence means one line: no newline anywhere in the entry.
+    assert "\n" not in text and "\r" not in text
 
 
 if __name__ == "__main__":
